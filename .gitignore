@@ -1,0 +1,25 @@
+# Secrets and local config — never commit
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials*.json
+token*.json
+agency-config.json
+agency-config.local.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated demo build output
+demo-output/
+.vercel/
+node_modules/
