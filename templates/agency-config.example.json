@@ -1,1 +1,82 @@
-
+{
+  "schema_version": "1.0",
+  "_comment": "EXAMPLE ONLY. Fictional agency. Never put passwords, API keys or tokens in this file or in Notion.",
+  "agency": {
+    "id": "example-web-studio",
+    "name": "Example Web Studio",
+    "website": "https://example.com",
+    "description": "A small studio that designs and builds fast, mobile-friendly websites for local businesses.",
+    "services": ["Business websites", "Redesigns", "Landing pages", "Basic e-commerce setup"],
+    "tone_of_voice": "Friendly, plain-spoken, respectful of the reader's time.",
+    "contact": {
+      "reply_to_email": "hello@example.com",
+      "phone": "+1-555-0100",
+      "meeting_link": "https://example.com/book"
+    },
+    "portfolio": [
+      {
+        "title": "Sample Bakery Site",
+        "url": "https://example.com/work/sample-bakery",
+        "summary": "Five-page responsive site with online ordering links.",
+        "approved_for_outreach": true
+      }
+    ]
+  },
+  "targeting": {
+    "regions": ["United States"],
+    "categories": ["Restaurants", "Salons", "Clinics", "Gyms"],
+    "excluded_categories": ["Adult entertainment", "Gambling", "Firearms", "Political organizations"],
+    "ideal_client_profile": "Owner-run local businesses with no website or an outdated, non-mobile-friendly one.",
+    "min_lead_score": 60
+  },
+  "pricing": {
+    "currency": "USD",
+    "min_project_price": 500,
+    "max_project_price": 5000,
+    "mention_price_in_first_email": false,
+    "packages": [
+      {"name": "Starter", "price_from": 500, "includes": ["Up to 3 pages", "Mobile responsive", "Contact form"]},
+      {"name": "Business", "price_from": 1500, "includes": ["Up to 8 pages", "SEO basics", "Analytics setup"]}
+    ]
+  },
+  "limits": {
+    "daily_lead_discovery": 25,
+    "daily_email_send": 20
+  },
+  "schedule": {
+    "timezone": "America/New_York",
+    "send_days": ["mon", "tue", "wed", "thu", "fri"],
+    "send_window": {"start": "10:00", "end": "16:00"}
+  },
+  "followups": {
+    "max_followups": 2,
+    "intervals_days": [3, 7]
+  },
+  "demo": {
+    "style": "Clean, modern, trust-building; palette and layout chosen per business type.",
+    "deploy_target": "vercel",
+    "noindex": true,
+    "max_similarity": 0.8,
+    "send_email_without_demo_if_deploy_fails": false
+  },
+  "automation": {
+    "mode": "paused",
+    "paused": true,
+    "_modes": "paused | review_first | auto_send"
+  },
+  "compliance": {
+    "legal_acknowledged": false,
+    "sender_postal_address": "123 Example Street, Example City, EX 00000, USA",
+    "opt_out_line": "If you'd rather not hear from us again, just reply \"unsubscribe\" and I'll stop right away.",
+    "banned_phrases": ["guaranteed results", "act now", "limited time only"],
+    "unsubscribe_confirmation_reply": true
+  },
+  "reply_rules": {
+    "auto_reply_categories": ["Wants pricing", "Wants portfolio", "Wants a meeting", "Asking questions", "Interested"],
+    "always_review": ["legal", "contract", "refund", "guarantee", "complaint"]
+  },
+  "notion": {
+    "parent_page_reference": "Paste the Notion page URL here (a URL is not a secret; the integration token is never stored here).",
+    "workspace_initialized": false
+  }
+}
